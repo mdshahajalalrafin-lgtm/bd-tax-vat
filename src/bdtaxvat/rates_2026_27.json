@@ -1,0 +1,235 @@
+{
+  "income_year": "2026-27",
+  "effective_from": "2026-07-01",
+  "effective_to": "2027-06-30",
+  "last_checked": "2026-12-28",
+  "payments": {
+    "audit_accounting": {
+      "name": "Audit and accounting fees",
+      "section": "90",
+      "tds_source": "Withholding Tax Rules 2026 (SRO 210/2026, amended by SRO 273/2026), rule 4, serial 2",
+      "tds": {
+        "individual": "15",
+        "other": "7.5"
+      },
+      "vat_code": "S034.00",
+      "vat_rate": "15",
+      "vat_source": "VDS Rules 2025 (SRO 182/2025, amended by SRO 258/2026), rule 3(1), S034.00",
+      "vat_method": "withheld",
+      "note": ""
+    },
+    "legal": {
+      "name": "Legal adviser fees",
+      "section": "90",
+      "tds_source": "Withholding Tax Rules 2026 (SRO 210/2026, amended by SRO 273/2026), rule 4, serial 2",
+      "tds": {
+        "individual": "15",
+        "other": "7.5"
+      },
+      "vat_code": "S045.00",
+      "vat_rate": "15",
+      "vat_source": "VDS Rules 2025 (SRO 182/2025, amended by SRO 258/2026), rule 3(1), S045.00",
+      "vat_method": "withheld",
+      "note": ""
+    },
+    "consultancy": {
+      "name": "Consultancy and supervisory fees",
+      "section": "90",
+      "tds_source": "Withholding Tax Rules 2026 (SRO 210/2026, amended by SRO 273/2026), rule 4, serial 1",
+      "tds": {
+        "individual": "15",
+        "other": "7.5"
+      },
+      "vat_code": "S032.00",
+      "vat_rate": "15",
+      "vat_source": "VDS Rules 2025 (SRO 182/2025, amended by SRO 258/2026), rule 3(1), S032.00",
+      "vat_method": "withheld",
+      "note": ""
+    },
+    "cleaning": {
+      "name": "Cleaning and maintenance of premises",
+      "section": "90",
+      "tds_source": "Withholding Tax Rules 2026 (SRO 210/2026, amended by SRO 273/2026), rule 4, serial 4",
+      "tds": {
+        "bill": "1",
+        "commission": "10"
+      },
+      "vat_code": "S065.00",
+      "vat_rate": "15",
+      "vat_source": "VDS Rules 2025 (SRO 182/2025, amended by SRO 258/2026), rule 3(1), S065.00",
+      "vat_method": "withheld",
+      "note": ""
+    },
+    "security": {
+      "name": "Security service",
+      "section": "90",
+      "tds_source": "Withholding Tax Rules 2026 (SRO 210/2026, amended by SRO 273/2026), rule 4, serial 4",
+      "tds": {
+        "bill": "1",
+        "commission": "10"
+      },
+      "vat_code": "S040.00",
+      "vat_rate": "15",
+      "vat_source": "VDS Rules 2025 (SRO 182/2025, amended by SRO 258/2026), rule 3(1), S040.00",
+      "vat_method": "withheld",
+      "note": ""
+    },
+    "manpower": {
+      "name": "Manpower supply",
+      "section": "90",
+      "tds_source": "Withholding Tax Rules 2026 (SRO 210/2026, amended by SRO 273/2026), rule 4, serial 4",
+      "tds": {
+        "bill": "1",
+        "commission": "10"
+      },
+      "vat_code": "S072.00",
+      "vat_rate": "15",
+      "vat_source": "VDS Rules 2025 (SRO 182/2025, amended by SRO 258/2026), rule 3(1), S072.00",
+      "vat_method": "withheld",
+      "note": ""
+    },
+    "event_management": {
+      "name": "Event management",
+      "section": "90",
+      "tds_source": "Withholding Tax Rules 2026 (SRO 210/2026, amended by SRO 273/2026), rule 4, serial 5",
+      "tds": {
+        "flat": "2"
+      },
+      "vat_code": "S071.00",
+      "vat_rate": "15",
+      "vat_source": "VDS Rules 2025 (SRO 182/2025, amended by SRO 258/2026), rule 3(1), S071.00",
+      "vat_method": "withheld",
+      "note": "SRO 273/2026 reduced this from 4% to 2%."
+    },
+    "catering": {
+      "name": "Catering and decorating",
+      "section": "90",
+      "tds_source": "Withholding Tax Rules 2026 (SRO 210/2026, amended by SRO 273/2026), rule 4, serial 5",
+      "tds": {
+        "flat": "2"
+      },
+      "vat_code": "S002.00",
+      "vat_rate": "15",
+      "vat_source": "VDS Rules 2025 (SRO 182/2025, amended by SRO 258/2026), rule 3(1), S002.00",
+      "vat_method": "withheld",
+      "note": "SRO 273/2026 reduced this from 4% to 2%."
+    },
+    "courier": {
+      "name": "Courier and express mail",
+      "section": "90",
+      "tds_source": "Withholding Tax Rules 2026 (SRO 210/2026, amended by SRO 273/2026), rule 4, serial 5",
+      "tds": {
+        "flat": "2"
+      },
+      "vat_code": "S028.00",
+      "vat_rate": "15",
+      "vat_source": "VDS Rules 2025 (SRO 182/2025, amended by SRO 258/2026), rule 3(1), S028.00",
+      "vat_method": "withheld",
+      "note": "SRO 273/2026 reduced this from 4% to 2%."
+    },
+    "vehicle_rental": {
+      "name": "Vehicle rental",
+      "section": "90",
+      "tds_source": "Withholding Tax Rules 2026 (SRO 210/2026, amended by SRO 273/2026), rule 4, serial 14",
+      "tds": {
+        "flat": "2"
+      },
+      "vat_code": "S049.00",
+      "vat_rate": "15",
+      "vat_source": "VDS Rules 2025 (SRO 182/2025, amended by SRO 258/2026), rule 3(1), S049.00",
+      "vat_method": "withheld",
+      "note": ""
+    },
+    "goods_transport": {
+      "name": "Transport of goods (not petroleum)",
+      "section": "90",
+      "tds_source": "Withholding Tax Rules 2026 (SRO 210/2026, amended by SRO 273/2026), rule 4, serial 14",
+      "tds": {
+        "flat": "2"
+      },
+      "vat_code": "S048.00",
+      "vat_rate": "15",
+      "vat_source": "VDS Rules 2025 (SRO 182/2025, amended by SRO 258/2026), rule 3(1), S048.00",
+      "vat_method": "withheld",
+      "note": ""
+    },
+    "repair": {
+      "name": "Repair and maintenance",
+      "section": "90",
+      "tds_source": "Withholding Tax Rules 2026 (SRO 210/2026, amended by SRO 273/2026), rule 4, serial 14",
+      "tds": {
+        "flat": "2"
+      },
+      "vat_code": "S031.00",
+      "vat_rate": "15",
+      "vat_source": "VDS Rules 2025 (SRO 182/2025, amended by SRO 258/2026), rule 3(1), S031.00",
+      "vat_method": "withheld",
+      "note": ""
+    },
+    "motor_garage": {
+      "name": "Motor garage or workshop",
+      "section": "90",
+      "tds_source": "Withholding Tax Rules 2026 (SRO 210/2026, amended by SRO 273/2026), rule 4, serial 10",
+      "tds": {
+        "flat": "5"
+      },
+      "vat_code": "S003.10",
+      "vat_rate": "10",
+      "vat_source": "VDS Rules 2025 (SRO 182/2025, amended by SRO 258/2026), rule 3(1), S003.10",
+      "vat_method": "withheld",
+      "note": ""
+    },
+    "construction": {
+      "name": "Construction work",
+      "section": "89",
+      "tds_source": "Withholding Tax Rules 2026 (SRO 210/2026, amended by SRO 273/2026), rule 3, serial 18",
+      "tds": {
+        "flat": "5"
+      },
+      "vat_code": "S004.00",
+      "vat_rate": "10",
+      "vat_source": "VDS Rules 2025 (SRO 182/2025, amended by SRO 258/2026), rule 3(1), S004.00",
+      "vat_method": "withheld",
+      "note": ""
+    },
+    "goods_general": {
+      "name": "Goods from a procurement provider (not listed elsewhere in rule 3)",
+      "section": "89",
+      "tds_source": "Withholding Tax Rules 2026 (SRO 210/2026, amended by SRO 273/2026), rule 3, serial 20",
+      "tds": {
+        "flat": "5"
+      },
+      "vat_code": "S037.00",
+      "vat_rate": "10",
+      "vat_source": "VDS Rules 2025 (SRO 182/2025, amended by SRO 258/2026), rule 3(1), S037.00",
+      "vat_method": "withheld",
+      "note": "Many goods have their own lower rate in rule 3. Check the list first."
+    },
+    "industrial_materials": {
+      "name": "Industrial raw and packing materials from a procurement provider",
+      "section": "89",
+      "tds_source": "Withholding Tax Rules 2026 (SRO 210/2026, amended by SRO 273/2026), rule 3, serial 17",
+      "tds": {
+        "flat": "3"
+      },
+      "vat_code": "S037.00",
+      "vat_rate": "10",
+      "vat_source": "VDS Rules 2025 (SRO 182/2025, amended by SRO 258/2026), rule 3(1), S037.00",
+      "vat_method": "withheld",
+      "note": ""
+    },
+    "rent": {
+      "name": "Rent of office, shop, warehouse or similar premises",
+      "section": "109",
+      "tds_source": "Income Tax Act 2023, section 109",
+      "tds": {
+        "flat": "10"
+      },
+      "vat_code": null,
+      "vat_rate": "15",
+      "vat_source": "VDS Rules 2025 (SRO 182/2025, amended by SRO 258/2026), rule 3(5)",
+      "vat_method": "paid_by_tenant",
+      "note": "The tenant pays the VAT by e-challan. Residential rent is outside this VAT rule."
+    }
+  }
+}
