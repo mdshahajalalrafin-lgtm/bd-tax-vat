@@ -10,7 +10,7 @@ Calculates tax deducted at source (TDS) and VAT deducted at source (VDS) on comm
 pip install git+https://github.com/mdshahajalalrafin-lgtm/bd-tax-vat
 ```
 
-Needs Python 3.9 or later. No other packages.
+Needs Python 3.11 or later. No other packages.
 
 ## Use
 
